@@ -12,7 +12,7 @@ describe('Kermit', () => {
     const header = packetBytes(packets[0]);
     expect(header[0]).toBe(0x01); // SOH
     expect(header[2]).toBe(0x46); // 'F'
-    expect(header.slice(4, 17)).toEqual(new TextEncoder().encode('hello.txt 13'));
+    expect(header.slice(4, 16)).toEqual(new TextEncoder().encode('hello.txt 13'));
   });
 
   it('length byte counts everything after it', () => {
