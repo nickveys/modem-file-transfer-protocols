@@ -1,5 +1,5 @@
 import { crc16Ccitt, crc16Le } from './crc';
-import { ascii, bytesOf, chunk, field, type Packet, type ProtocolDef, u8 } from './types';
+import { ascii, chunk, field, type Packet, type ProtocolDef, u8 } from './types';
 
 const SOH = 0x01;
 const MAX_DATA = 92; // default: length byte counts type+seq+data+CRC (max 94)
